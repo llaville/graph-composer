@@ -4,6 +4,10 @@
 [![downloads on GitHub](https://img.shields.io/github/downloads/clue/graph-composer/total?color=blue&label=downloads%20on%20GitHub)](https://github.com/clue/graph-composer/releases)
 [![installs on Packagist](https://img.shields.io/packagist/dt/clue/graph-composer?color=blue&label=installs%20on%20Packagist)](https://packagist.org/packages/clue/graph-composer)
 
+> [!CAUTION]
+>
+> For reasons listed at https://github.com/llaville/php-compatinfo-db/discussions/154, this fork is unmaintained since 2026-12-28
+
 > [!IMPORTANT]
 >
 > What's make the difference between original project and this fork ?
